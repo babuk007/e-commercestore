@@ -9,8 +9,8 @@
     <name>Legacy Struts E-Commerce Store</name>
     
     <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
         <struts.version>1.3.10</struts.version>
     </properties>
 
